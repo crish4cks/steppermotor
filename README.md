@@ -37,6 +37,8 @@ Build the sources:
     cmake ..
     make
 
+NOTE: Until now, the whole code has been tested on a Raspberry Pi 1, model B, [ board revision 000f ](http://elinux.org/RPi_HardwareHistory)
+
 Perform a simple test:
 
     sudo ./Test
