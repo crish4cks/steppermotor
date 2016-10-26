@@ -21,6 +21,7 @@ class StepperMotor {
         void setGPIOutputs(unsigned in1, unsigned in2, unsigned in3, unsigned in4);
         void setThreshold(unsigned threshold);
         void run(int direction, unsigned angle, unsigned speed);
+        void wait(unsigned milliseconds) const;
 
     private:
         vector< vector<unsigned> > sequence; // the switching sequence

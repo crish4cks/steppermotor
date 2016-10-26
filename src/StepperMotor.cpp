@@ -7,15 +7,15 @@
 
 using namespace std;
 
-// Switching sequence for the 28BYJ48
-static const unsigned SEQUENCE[8][4] = { {1, 0, 0, 1},
-                                         {1, 0, 0, 0},
+// Switching sequence for the 28BYJ48 (=> clockwise)
+static const unsigned SEQUENCE[8][4] = { {1, 0, 0, 0},
                                          {1, 1, 0, 0},
                                          {0, 1, 0, 0},
                                          {0, 1, 1, 0},
                                          {0, 0, 1, 0},
                                          {0, 0, 1, 1},
-                                         {0, 0, 0, 1} };
+                                         {0, 0, 0, 1},
+                                         {1, 0, 0, 1} };
 
 // Step angle / gear reduction ratio (5.625 / 63.68395)
 static const float stepAngle = 0.0883268076179f;
@@ -138,4 +138,8 @@ void StepperMotor::run(int direction, unsigned angle, unsigned speed) {
     this->nsteps += nsteps;
     current_pos += direction * ndegrees;
     running = false;
+}
+
+void StepperMotor::wait(unsigned milliseconds) const {
+    delay(milliseconds);
 }
