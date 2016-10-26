@@ -31,9 +31,6 @@ StepperMotor::StepperMotor() {
         for(unsigned j = 0; j < sequence.at(i).size(); j++)
             sequence.at(i).at(j) = SEQUENCE[i][j];
     wiringPiSetup();
-
-    // GPIO 17, GPIO 18, GPIO 27, GPIO 22
-    setGPIOutputs(0, 1, 2, 3);
 }
 
 
