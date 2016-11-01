@@ -1,6 +1,8 @@
 #include "StepperMotor.hpp"
 
 int main() {
+
+    // StepperMotor object declaration
     StepperMotor sm;
 
     // RPi GPIO | WiringPi
@@ -36,7 +38,7 @@ int main() {
     // Sleep for 1 second
     sm.wait(1000);
 
-    // Rotate of 270 degrees counterclockwiser at 60% of speed
+    // Rotate of 270 degrees counterclockwise at 60% of speed
     // It stops at -90 degrees (because of the threshold)
     sm.run(-1, 270, 60);
 
