@@ -1,6 +1,7 @@
 // Copyright (c) 2016, Cristiano Urban (http://crish4cks.net)
 //
-// Stepper motor class
+// A simple C++ class created to provide an easily interaction with 
+// the geared stepper motor 28BYJ48 through the ULN2003APG driver.
 //
 
 #ifndef STEPPER_MOTOR_HPP
@@ -24,12 +25,12 @@ class StepperMotor {
         void wait(unsigned milliseconds) const;
 
     private:
-        vector< vector<unsigned> > sequence; // the switching sequence
-        bool running; // state of the stepper motor
-        unsigned threshold;  // symmetric threshold in degrees (must be != 0)
-        int current_pos; // current position in degrees
-        unsigned nsteps; // total number of steps from the beginning
-        unsigned in1, in2, in3, in4; // stepper motor driver inputs
+        vector< vector<unsigned> > sequence;   // the switching sequence
+        bool running;                          // state of the stepper motor
+        unsigned threshold;                    // symmetric threshold in degrees
+        int current_pos;                       // current position in degrees
+        unsigned nsteps;                       // total number of steps from the beginning
+        unsigned in1, in2, in3, in4;           // stepper motor driver inputs
 };
 
 #endif
