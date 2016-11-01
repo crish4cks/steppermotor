@@ -5,16 +5,16 @@
 
 ### What do I need to compile/run the code? ###
 
-* A [ Raspberry Pi ](https://www.raspberrypi.org/) with a Linux distro installed (i.e. Raspbian)
+* A [Raspberry Pi](https://www.raspberrypi.org) with a Linux distro installed (i.e. Raspbian)
 * a C/C++ compiler (gcc-g++)
-* the [ WiringPi library ](http://wiringpi.com/)
+* the [WiringPi library](http://wiringpi.com)
 * cmake
 * git
 
 ### Setup ###
 
 #### How to download and install the WiringPi library ####
-[ Here ](http://wiringpi.com/download-and-install/) you can find all the instructions.    
+[Here](http://wiringpi.com/download-and-install) you can find all the instructions.    
 
 
 #### Download, compile and run the code in this repo ####
@@ -37,7 +37,7 @@ Build the sources:
     cmake ..
     make
 
-NOTE: Until now, the whole code has been tested on a Raspberry Pi 1, model B, [ board revision 000f ](http://elinux.org/RPi_HardwareHistory)
+NOTE: Until now, the whole code has been tested on a Raspberry Pi 1, model B, [board revision 000f](http://elinux.org/RPi_HardwareHistory)
 
 Perform a simple test:
 
