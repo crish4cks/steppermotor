@@ -1,6 +1,6 @@
 ### What is this repository for? ###
 
-* A simple C++ class created to provide an easily interaction with the geared stepper motor 28BYJ48 through the ULN003APG driver. 
+* A simple C++ class created to provide an easily interaction with the geared stepper motor 28BYJ48 through the ULN2003APG driver. 
 * Version: 0.1
 
 ### What do I need to compile/run the code? ###
