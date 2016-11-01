@@ -32,7 +32,7 @@ Download the 'current' version:
 
 Build the sources:
     
-    cd StepperMotor/
+    cd steppermotor/
     mkdir build && cd build
     cmake ..
     make
