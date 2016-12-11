@@ -1,6 +1,15 @@
+// Test_1.cpp
+//
+// A simple test to drive the stepper motor.
+//
+
+#include <wiringPi.h>
 #include "StepperMotor.hpp"
 
 int main() {
+    
+    // wiringPi initialization
+    wiringPiSetup();
 
     // StepperMotor object declaration
     StepperMotor sm;
