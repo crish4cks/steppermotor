@@ -32,7 +32,6 @@ StepperMotor::StepperMotor() {
     for(unsigned i = 0; i < sequence.size(); i++)
         for(unsigned j = 0; j < sequence.at(i).size(); j++)
             sequence.at(i).at(j) = SEQUENCE[i][j];
-    wiringPiSetup();
 }
 
 
