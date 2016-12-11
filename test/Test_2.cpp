@@ -40,7 +40,7 @@ int main() {
     
     // Sleep for 2 seconds (2 x 1 second)
     sm1.wait(1000);
-    sm2.wait(1000)
+    sm2.wait(1000);
     
     // Rotate of 90 degrees counterclockwise at 80% of speed
     sm1.run(-1, 90, 80);
