@@ -41,7 +41,7 @@ NOTE: Until now, the whole code has been tested on a Raspberry Pi 1, model B, [b
 
 Perform a simple test:
 
-    sudo ./Test
+    sudo ./Test_1
 
 
 If you want to keep clean the build directory, you can use this simple bash script:
