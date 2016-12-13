@@ -1,7 +1,7 @@
 // Test_3.cpp
 //
 // Similar to Test_1.cpp, but with two stepper motors
-// running in parallel, taking advantage of multithreading.
+// running in parallel (multithread version).
 //
 
 #include <stdlib.h>
@@ -113,14 +113,14 @@ void * runStepperMotor2(void *arg) {
     // NOTE: Before starting, the current position of both
     // the stepper motors corresponds to 0 degrees
 
-    // Rotate of 90 degrees clockwise at 100% of speed
-    psm2->run(1, 90, 100);
+    // Rotate of 90 degrees counterclockwise at 100% of speed
+    psm2->run(-1, 90, 100);
 
     // Sleep for 2 seconds
     psm2->wait(2000);
 
-    // Rotate of 90 degrees counterclockwise at 80% of speed
-    psm2->run(-1, 90, 80);
+    // Rotate of 90 degrees clockwise at 80% of speed
+    psm2->run(1, 90, 80);
 
     // Sleep for 1 second
     psm2->wait(1000);
@@ -128,16 +128,16 @@ void * runStepperMotor2(void *arg) {
     // Set a threshold of 90 degrees
     psm2->setThreshold(90);
 
-    // Rotate of 180 degrees clockwise at 100% of speed
-    // It stops at +90 degrees (beacause of the threshold)
-    psm2->run(1, 180, 100);
+    // Rotate of 180 degrees counterclockwise at 100% of speed
+    // It stops at -90 degrees (beacause of the threshold)
+    psm2->run(-1, 180, 100);
 
     // Sleep for 1 second
     psm2->wait(1000);
 
-    // Rotate of 270 degrees counterclockwise at 60% of speed
-    // It stops at -90 degrees (because of the threshold)
-    psm2->run(-1, 270, 60);
+    // Rotate of 270 degrees clockwise at 60% of speed
+    // It stops at +90 degrees (because of the threshold)
+    psm2->run(1, 270, 60);
 
     // Free the memory
     free(psm2);
