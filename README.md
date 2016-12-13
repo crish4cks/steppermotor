@@ -54,7 +54,7 @@ If you want to keep clean the build directory, you can use this simple bash scri
            cmake_install.cmake \
            libStepperMotor.a \
            Makefile \
-           Test
+           Test*
 
 ### Who do I talk to? ###
 
