@@ -41,7 +41,7 @@ int main() {
     sm.setThreshold(90);
 
     // Rotate of 180 degrees clockwise at 100% of speed
-    // It stops at +90 degrees (beacause of the threshold)
+    // It stops at +90 degrees (because of the threshold)
     sm.run(1, 180, 100);
 
     // Sleep for 1 second
