@@ -57,8 +57,8 @@ int main() {
     sm2.setThreshold(45);
 
     // Rotate of 180 degrees clockwise at 100% of speed
-    // sm1 stops at +90 degrees (beacause of the threshold)
-    // sm2 stops at +45 degrees (beacause of the threshold)
+    // sm1 stops at +90 degrees (because of the threshold)
+    // sm2 stops at +45 degrees (because of the threshold)
     sm1.run(1, 180, 100);
     sm2.run(1, 180, 100);
     

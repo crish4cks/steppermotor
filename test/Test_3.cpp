@@ -80,7 +80,7 @@ void * runStepperMotor1(void *arg) {
     psm1->setThreshold(90);
 
     // Rotate of 180 degrees clockwise at 100% of speed
-    // It stops at +90 degrees (beacause of the threshold)
+    // It stops at +90 degrees (because of the threshold)
     psm1->run(1, 180, 100);
 
     // Sleep for 1 second
@@ -129,7 +129,7 @@ void * runStepperMotor2(void *arg) {
     psm2->setThreshold(90);
 
     // Rotate of 180 degrees counterclockwise at 100% of speed
-    // It stops at -90 degrees (beacause of the threshold)
+    // It stops at -90 degrees (because of the threshold)
     psm2->run(-1, 180, 100);
 
     // Sleep for 1 second
