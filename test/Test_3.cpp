@@ -32,19 +32,20 @@ int main() {
     psm1 = (StepperMotor *) malloc(sizeof(StepperMotor));
     psm2 = (StepperMotor *) malloc(sizeof(StepperMotor));
 
-    // Make a copy of the objects content
-    *psm1 = sm1;
-    *psm2 = sm2;
+    // Make a copy of the objects references
+    psm1 = &sm1;
+    psm2 = &sm2;
 
     // Launch the threads passing the two pointers as arguments
-    pthread_create(&tsm1, NULL, &runStepperMotor1, psm1);
-    pthread_create(&tsm2, NULL, &runStepperMotor2, psm2);
+    pthread_create(&tsm1, NULL, &runStepperMotor1, (void *) psm1);
+    pthread_create(&tsm2, NULL, &runStepperMotor2, (void *) psm2);
 
     // Wait until the threads terminate
     pthread_join(tsm1, NULL);
     pthread_join(tsm2, NULL);
 
-    return 0;
+    // Keep alive the main() until all the threads are done
+    pthread_exit(NULL);
 }
 
 
@@ -90,10 +91,8 @@ void * runStepperMotor1(void *arg) {
     // It stops at -90 degrees (because of the threshold)
     psm1->run(-1, 270, 60);
 
-    // Free the memory
-    free(psm1);
-
-    return NULL;
+    // return NULL;
+    pthread_exit(NULL);
 }
 
 
@@ -139,8 +138,6 @@ void * runStepperMotor2(void *arg) {
     // It stops at +90 degrees (because of the threshold)
     psm2->run(1, 270, 60);
 
-    // Free the memory
-    free(psm2);
-
-    return NULL;
-};
+    // return NULL;
+    pthread_exit(NULL);
+}
